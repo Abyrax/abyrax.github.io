@@ -1,6 +1,4 @@
-/* BondLog — progressive enhancement only.
-   The page works without this file: content, navigation, and the honest
-   "coming soon" CTA state are all in the HTML. */
+/* BondLog — progressive enhancement for the website. */
 
 (function () {
   document.documentElement.classList.add('js');
@@ -32,29 +30,6 @@
   if (themeToggle) {
     themeToggle.addEventListener('click', function () {
       setTheme(themeRoot.getAttribute('data-theme') === 'light' ? 'dark' : 'light', true);
-    });
-  }
-
-  /* ------------------------------------------------------------------
-     App Store URL
-     Set this to the live listing when it exists (e.g.
-     "https://apps.apple.com/app/id0000000000"). While it is empty, the
-     CTAs stay in their honest status state.
-  ------------------------------------------------------------------ */
-  var APP_STORE_URL = '';
-
-  var storeCtas = document.querySelectorAll('[data-store-cta]');
-  if (APP_STORE_URL) {
-    storeCtas.forEach(function (el) {
-      var a = document.createElement('a');
-      a.className = el.className.replace('is-soon', '').trim() + ' btn-store';
-      a.href = APP_STORE_URL;
-      a.textContent = 'Download on the App Store';
-      el.replaceWith(a);
-    });
-  } else {
-    storeCtas.forEach(function (el) {
-      el.setAttribute('title', 'BondLog is not on the App Store yet.');
     });
   }
 
@@ -518,18 +493,6 @@
       datePill.textContent = DATE_PRESETS[dateIndex].pill;
     });
   }
-
-  /* ---------- "Coming soon" status feedback ---------- */
-  var storeNote = document.querySelector('[data-store-note]');
-  document.querySelectorAll('button[data-store-cta]').forEach(function (button) {
-    button.addEventListener('click', function () {
-      if (!storeNote) return;
-      storeNote.classList.remove('is-flash');
-      void storeNote.offsetWidth;
-      storeNote.classList.add('is-flash');
-      storeNote.scrollIntoView({ block: 'nearest', behavior: reduced.matches ? 'auto' : 'smooth' });
-    });
-  });
 
   var INSIGHTS = [
     { title: 'A run of you reaching out', body: 'Your last 3 interactions with Maya were all started by you.', foot: 'Maya · calculated on this iPhone' },

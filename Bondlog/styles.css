@@ -202,12 +202,6 @@ button { font: inherit; }
 }
 .lede strong { color: var(--ink); font-weight: 600; }
 .fine { margin-top: 22px; font-size: 13.5px; line-height: 1.55; color: var(--ink-3); border-radius: 8px; }
-.fine.is-flash { animation: note-flash 1.5s ease; }
-@keyframes note-flash {
-  0%, 60% { background: var(--violet-soft); box-shadow: 0 0 0 8px var(--violet-soft); }
-  100% { background: transparent; box-shadow: 0 0 0 8px transparent; }
-}
-@media (prefers-reduced-motion: reduce) { .fine.is-flash { animation-duration: 2.2s; } }
 
 /* ---------- Buttons & marks ---------- */
 .btn {
@@ -222,12 +216,6 @@ button { font: inherit; }
 .btn:active { translate: 0 1px; }
 .btn-small { font-size: 13px; padding: 7px 14px; }
 .btn-big { font-size: 19px; padding: 16px 30px; box-shadow: inset 0 1px 0 rgba(245, 245, 245, 0.3), 0 16px 34px -18px rgba(24, 24, 28, 0.55); }
-.btn.is-soon {
-  background: var(--violet); color: var(--on-violet);
-  box-shadow: inset 0 1px 0 rgba(245, 245, 245, 0.28), 0 12px 30px -16px rgba(24, 24, 28, 0.55);
-  cursor: pointer;
-}
-.btn.is-soon:hover { background: var(--violet-hover); text-decoration: none; }
 
 .mark { display: inline-grid; place-items: center; flex: none; }
 .mark img { display: block; width: 66%; height: 66%; object-fit: contain; }
@@ -689,7 +677,7 @@ html.js .chips .chip { cursor: pointer; }
 .type.active { background: rgba(114, 59, 250, 0.3); color: var(--night-text); box-shadow: inset 0 0 0 1px rgba(173, 143, 248, 0.7); }
 html.js .demo-panel .type { cursor: pointer; }
 html.js .demo-panel .type:not(.active):hover { background: rgba(245, 245, 245, 0.14); }
-html.js .logbtn, html.js .tab, html.js .v-org .chip, html.js .v-unarchive, html.js .v-undo, html.js .btn.is-soon { cursor: pointer; }
+html.js .logbtn, html.js .tab, html.js .v-org .chip, html.js .v-unarchive, html.js .v-undo { cursor: pointer; }
 html.js .logbtn:hover { background: rgba(245, 245, 245, 0.14); }
 .phone.is-tappable { cursor: pointer; }
 .confirmpane { flex-direction: row; gap: 10px; padding-inline: 16px; font-size: 13px; }
@@ -1306,7 +1294,6 @@ html.js .v-segmented .seg, html.js .vtype { cursor: pointer; }
   :root[data-theme="dark"] .card,
   :root[data-theme="dark"] .faq-item,
   :root[data-theme="dark"] .people-shot img { border-color: var(--line-strong); }
-  .btn.is-soon { box-shadow: inset 0 0 0 2px var(--focus); }
   .phone { box-shadow: inset 0 0 0 2px rgba(245, 245, 245, 0.3), 0 46px 90px -32px rgba(24, 24, 28, 0.6); }
 }
 @media (prefers-reduced-data: reduce) {
