@@ -836,9 +836,9 @@ html.js .logbtn:hover { background: rgba(245, 245, 245, 0.14); }
   min-width: 0;
 }
 .card h3 { font-size: clamp(22px, 2.4vw, 29px); line-height: 1.12; font-weight: 650; letter-spacing: -0.024em; }
-.card p { margin-top: 10px; color: var(--ink-2); font-size: 16.5px; line-height: 1.45; max-width: 34em; }
-.card p em { font-style: normal; color: var(--ink); font-weight: 500; }
-.card-visual { margin-top: auto; min-width: 0; }
+.card-copy p { margin-top: 10px; color: var(--ink-2); font-size: 16.5px; line-height: 1.45; max-width: 34em; }
+.card-copy p em { font-style: normal; color: var(--ink); font-weight: 500; }
+.card-visual { min-width: 0; }
 @media (max-width: 960px) {
   .cards { grid-template-columns: 1fr; }
 }
@@ -964,11 +964,12 @@ html.js .logbtn:hover { background: rgba(245, 245, 245, 0.14); }
 .v-bar-track { height: 7px; border-radius: 980px; overflow: hidden; background: var(--tint); }
 .v-bar-track i { display: block; height: 100%; border-radius: inherit; background: var(--bar-accent); }
 
-.v-settings {
-  display: grid; padding: 4px 16px;
+.v-settings, .v-org {
+  display: grid; padding-inline: 16px;
   background: var(--surface); border: 1px solid var(--line); border-radius: 18px;
   box-shadow: 0 14px 30px -24px rgba(24, 24, 28, 0.3);
 }
+.v-settings { padding-block: 4px; }
 .v-setting {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2px 12px;
   padding: 13px 0; font-size: 13px;
@@ -977,7 +978,6 @@ html.js .logbtn:hover { background: rgba(245, 245, 245, 0.14); }
 .v-setting + .v-setting { border-top: 1px solid var(--line); }
 .v-setting b { font-size: 12.5px; font-weight: 600; color: var(--ink-2); white-space: nowrap; }
 .v-seg-small i { font-size: 9.5px; padding: 3px 6px; }
-.v-chev { color: var(--ink-3); font-size: 16px; }
 
 .v-insight {
   display: grid; gap: 7px; text-align: left;
@@ -1002,9 +1002,10 @@ html.js .logbtn:hover { background: rgba(245, 245, 245, 0.14); }
 }
 .v-feed-rows small { margin-left: auto; color: var(--ink-3); font-size: 11.5px; }
 
-.v-org { display: grid; gap: 10px; }
+.v-org { gap: 10px; padding-block: 14px; }
 .v-org .layout-picker { justify-self: start; }
 .v-org .chips { padding: 0; flex-wrap: wrap; }
+.v-org .chip { padding: 7px 10px; }
 .v-org-label { margin-top: 2px; font-size: 11px; font-weight: 650; color: var(--ink-3); text-transform: uppercase; letter-spacing: 0.05em; }
 .v-archived {
   display: flex; align-items: center; gap: 11px;
@@ -1018,6 +1019,13 @@ html.js .logbtn:hover { background: rgba(245, 245, 245, 0.14); }
 .v-unarchive { flex: none; color: var(--violet-ink); font-weight: 600; font-size: 13px; }
 .v-org-empty { display: flex; align-items: center; gap: 8px; padding: 12px 14px; border-radius: 14px; background: var(--tint); font-size: 13.5px; color: var(--ink-2); }
 .v-undo { color: var(--violet-ink); font-weight: 600; }
+@media (max-width: 360px) {
+  .v-settings, .v-org { padding-inline: 12px; }
+  .v-archived { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 5px 10px; }
+  .v-archived-avatar { grid-row: span 2; }
+  .v-archived-copy small { white-space: normal; }
+  .v-unarchive { grid-column: 2; justify-self: start; }
+}
 
 /* Reach out vignette */
 .v-reachout .ro-card { margin-top: 0; }
@@ -1255,6 +1263,7 @@ html.js .v-segmented .seg, html.js .vtype { cursor: pointer; }
 :root[data-theme="dark"] .v-summary,
 :root[data-theme="dark"] .v-stats,
 :root[data-theme="dark"] .v-settings,
+:root[data-theme="dark"] .v-org,
 :root[data-theme="dark"] .v-insight,
 :root[data-theme="dark"] .faq-item {
   box-shadow: 0 18px 44px -34px rgba(0, 0, 0, 0.9);

@@ -16,7 +16,7 @@
   })();
 </script>
 <title>BondLog — A private journal for the people you care about</title>
-<meta name="description" content="BondLog helps you keep in touch with the people who matter. Log a call, message, or meet-up in a swipe, see who’s due for a catch-up, and set one-time or keep-in-touch reminders. Relationship data stays on your iPhone.">
+<meta name="description" content="BondLog helps you keep in touch with the people who matter. Log a call, message, or meet-up in a swipe, see who’s due for a catch-up, and set one-time or keep-in-touch reminders. Your journal stays on your iPhone or iPad.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="BondLog — Your people. Still close.">
 <meta property="og:description" content="A private, on-device journal for the relationships you want to keep warm. Manual logging, factual insights, no account.">
@@ -38,24 +38,24 @@
   "name": "BondLog",
   "alternateName": "Last Contact",
   "applicationCategory": "LifestyleApplication",
-  "operatingSystem": "iOS 27 or later",
+  "operatingSystem": "iOS 27 or later, iPadOS 27 or later",
   "description": "A private, on-device relationship journal. Log calls, messages, meet-ups, and shared videos manually, see who is due for a catch-up, and set one-time or keep-in-touch reminders. No account, no ads, no cloud AI for relationship data.",
   "isAccessibleForFree": true,
   "downloadUrl": "https://apps.apple.com/us/app/bondlog/id6839401914",
   "featureList": [
-    "Manual swipe and slide interaction logging",
+    "Swipe logging with Undo, backdating, and history editing",
     "Reach out list with due reminders and upcoming dates",
     "One-time and keep-in-touch local reminders with quick snooze presets",
     "Reminder notification status, test notifications, and name-hiding privacy",
-    "Birthdays, special dates, memory cues, and multiple dated notes",
+    "Birthdays and special dates with optional yearly alerts, memory cues, and dated notes",
     "Basic and Plus on-device insights with a per-person photo filter",
     "General stats with interaction, people, initiation, and channel breakdowns",
     "Per-person contact rhythm, recent history, and Plus gap chart",
-    "Configurable weekly check-in day and time",
+    "Configurable weekly check-in, one-time reminder delay, and favorite snooze",
     "Language shortcut, default channel, and appearance preferences",
     "Backup export history and in-app troubleshooting",
     "List and gallery people layouts with drag reordering",
-    "Home Screen widget logging with Undo",
+    "Logging with Undo on small, medium, and large Home Screen widgets",
     "Photo-inclusive backup and restore",
     "Manage subscription and restore purchases",
     "Categories and archiving"
@@ -65,7 +65,7 @@
 <link rel="icon" href="assets/BondLogIcon-32.png" sizes="32x32">
 <link rel="icon" href="assets/BondLogIcon-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="assets/BondLogIcon-192.png">
-<link rel="stylesheet" href="styles.css?v=33">
+<link rel="stylesheet" href="styles.css?v=34">
 </head>
 <body>
 <svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
@@ -179,7 +179,7 @@
       <div class="hero-copy">
         <p class="hero-chip"><span class="mark mark-dark"><img class="mark-icon" src="assets/BondLogIcon-192.png" alt="" width="192" height="192" decoding="async"><img class="mark-rope" src="assets/bondlog-mark-192.png" alt="" width="192" height="192" decoding="async"></span>BondLog <em>· private relationship journal</em></p>
         <h1 class="hero-headline"><span>Your people.</span> <span>Still close<i class="hero-dot" aria-hidden="true">.</i></span></h1>
-        <p class="lede">BondLog is a quiet journal for the relationships you want to keep warm. Log a call, a message, or a meet-up in a swipe, see who’s due for a catch-up, and set reminders that fit your rhythm. <strong>Your relationship data stays on your iPhone.</strong></p>
+        <p class="lede">BondLog is a quiet journal for the relationships you want to keep warm. Log a call, a message, or a meet-up in a swipe, see who’s due for a catch-up, and set reminders that fit your rhythm. <strong>Your journal stays on your device.</strong></p>
         <div class="hero-actions">
           <a class="btn btn-big" href="https://apps.apple.com/us/app/bondlog/id6839401914">Download on the App Store</a>
           <a href="#demo">See how it works ›</a>
@@ -380,7 +380,7 @@
         <dl class="glance-facts">
           <div class="glance-fact">
             <dt>Made for</dt>
-            <dd>iPhone<small>iOS 27 or later</small></dd>
+            <dd>iPhone and iPad<small>iOS or iPadOS 27+</small></dd>
           </div>
           <div class="glance-fact">
             <dt>Speaks</dt>
@@ -429,14 +429,13 @@
     <div class="wrap">
       <header class="section-head reveal">
         <h2 class="headline">Built for a two-second habit.</h2>
-        <p class="lede">Ten small pieces that add up to one thing: staying in touch on purpose.</p>
       </header>
 
       <div class="cards">
         <article class="card reveal">
           <div class="card-copy">
             <h3>Log it in a swipe</h3>
-            <p>Tap a person to open the swipe controls on their row. Slide right when you reached out or left when they did, then tap In Person, Call, Message, or Video. Tap the row again to close it. Logged it late? You can still save it with the date it actually happened.</p>
+            <p>Tap a person, then swipe right if you reached out or left if they did. Choose a channel to save it. Undo a slip right away, or use the profile to log a past date and edit earlier entries.</p>
           </div>
           <div class="card-visual" aria-hidden="true">
             <div class="v-swipe-stack">
@@ -459,7 +458,7 @@
         <article class="card reveal">
           <div class="card-copy">
             <h3>Log from your Home Screen</h3>
-            <p>Add a <strong>small, medium, or large</strong> BondLog widget and log a call, message, or meet-up without opening the app — with Undo. <strong>You don’t need to open the app every time.</strong> The medium and large widgets page through up to twelve people, ordered by your list or by most overdue; the small widget shows a read-only grid. Lock Screen accessories show a person and their recency.</p>
+            <p>Log from any <strong>small, medium, or large</strong> BondLog widget. Tap a person, choose who reached out, then pick a channel. Undo a log right from the widget.</p>
           </div>
           <div class="card-visual" aria-hidden="true">
             <div class="v-widget">
@@ -481,7 +480,7 @@
         <article class="card reveal">
           <div class="card-copy">
             <h3>Reach out when it’s due</h3>
-            <p>The <em>Reach out</em> tab groups everyone with a reminder due or a date coming up into glass cards, so you can Log, snooze from 15 minutes to next week, mark a reminder done, or open the person. Plus adds a Weekly review of who to reach out to, and why.</p>
+            <p>See due reminders and upcoming dates in <em>Reach out</em>. Log a catch-up, snooze a reminder, or mark a one-time reminder done. Plus adds a Weekly review with people you may want to reach out to and why.</p>
           </div>
           <div class="card-visual" aria-hidden="true">
             <div class="v-reachout">
@@ -500,7 +499,7 @@
         <article class="card reveal">
           <div class="card-copy">
             <h3>Reminders that fit your rhythm</h3>
-            <p>Set a one-time reminder with hour and minute wheels or a custom date, and a separate keep-in-touch schedule — weekly to custom. Snooze anything due from 15 minutes to next week; smart and minute/hour frequencies are part of Plus. Reminder settings can test notifications, and Hide names in reminders keeps alerts generic.</p>
+            <p>Set a one-time reminder for a specific day or a recurring Keep in Touch reminder. Plus adds Smart reminders based on your contact history and shorter schedules measured in minutes or hours.</p>
           </div>
           <div class="card-visual" aria-hidden="true">
             <div class="v-reminders">
@@ -519,7 +518,7 @@
         <article class="card reveal">
           <div class="card-copy">
             <h3>Dates, notes, and memory cues</h3>
-            <p>Add a birthday, labeled special dates, and a short memory cue. Each profile also keeps a list of dated notes — add, edit, or delete them from the person’s page, and saved notes appear on their People card.</p>
+            <p>Save birthdays and special dates with optional yearly alerts. Keep a short memory cue and dated notes in each profile so you can remember what to ask about next time.</p>
           </div>
           <div class="card-visual" aria-hidden="true">
             <div class="v-dates">
@@ -533,7 +532,7 @@
         <article class="card reveal">
           <div class="card-copy">
             <h3>See where you stand</h3>
-            <p>Open a person for their latest interaction and next reminder, then a Contact rhythm you can tap by week or month. Who reached out breaks the same period down by initiator, Communication by channel, and Recent History sits right below with channel and period filters. Free covers 7 and 30 days; Plus adds 90-day, one-year, and all-time ranges, a monthly heatmap, a typical-gap chart, and period comparisons.</p>
+            <p>Open a person’s Summary to see their Contact rhythm, who reached out, and which channels you used. Filter Recent History by period or channel. Plus adds longer ranges, a typical-gap chart, and period comparisons.</p>
           </div>
           <div class="card-visual" aria-hidden="true">
             <div class="v-activity">
@@ -559,7 +558,7 @@
         <article class="card reveal">
           <div class="card-copy">
             <h3>Facts, not feelings</h3>
-            <p>A ranked feed of on-device observations — streaks, longest gaps, favorite dayparts, quiet channels, category trends. A photo row filters the feed by person. Basic Insights is free; Plus adds typical-gap and two-period channel comparisons that open the matching Summary, with one matching preview free. New cards can be hidden with Undo and shown again, and you choose which people and types appear.<sup><a href="#fn2" id="fnref2">2</a></sup></p>
+            <p>Insights surfaces patterns such as reconnecting after a gap, who often reaches out, and channels you use less. Filter by person or hide observations. Everything is calculated on your device.<sup><a href="#fn2" id="fnref2">2</a></sup></p>
           </div>
           <div class="card-visual" aria-hidden="true">
             <div class="v-insight" id="insightCard">
@@ -578,7 +577,7 @@
         <article class="card reveal">
           <div class="card-copy">
             <h3>The bigger picture</h3>
-            <p>Open General stats for a whole-circle view. Choose 7 days, 30 days, or all time to see interactions, people contacted, who reached out, and a communication breakdown by channel. Free, calculated on this iPhone.</p>
+            <p>See everyone’s activity in General stats. Pick 7 days, 30 days, or all time to check how many people you contacted, who reached out, and how you kept in touch.</p>
           </div>
           <div class="card-visual" aria-hidden="true">
             <div class="v-stats">
@@ -614,18 +613,18 @@
         <article class="card reveal">
           <div class="card-copy">
             <h3>Organize and archive</h3>
-            <p>Group people into categories, switch between List and Gallery, and drag cards into your own order. Tap a row for swipe controls, or its chevron for the full profile. When a connection goes quiet, archive it — the history stays, the list stays calm.</p>
+            <p>Group people into categories and drag to reorder them in List or Gallery. Archive someone to clear space from your active list. You can bring them back with their history intact.</p>
           </div>
           <div class="card-visual" aria-hidden="true">
             <div class="v-org">
               <span class="layout-picker"><span>Gallery</span><span class="on">List</span></span>
               <div class="chips">
-                <span class="chip selected">All</span><span class="chip">Family</span><span class="chip">Friends</span><span class="chip">Work</span><span class="chip chip-add">＋</span>
+                <span class="chip selected">All</span><span class="chip">Family</span><span class="chip">Friends</span>
               </div>
               <p class="v-org-label">Archived</p>
               <div class="v-archived">
                 <span class="v-archived-avatar" style="--av-bg:linear-gradient(140deg,rgba(114,59,250,.24),rgba(114,59,250,.46))">👩🏽</span>
-                <span class="v-archived-copy"><b>Sofia Almeida</b><small>Friends · Archived 2 weeks ago</small></span>
+                <span class="v-archived-copy"><b>Sofia Almeida</b><small>Friends · 2 weeks ago</small></span>
                 <span class="v-unarchive">Unarchive</span>
               </div>
               <p class="v-org-empty" hidden><span>Sofia moved back to your list.</span><span class="v-undo">Undo</span></p>
@@ -636,7 +635,7 @@
         <article class="card reveal">
           <div class="card-copy">
             <h3>Make it yours</h3>
-            <p>Choose appearance and language, set a default logging channel, and schedule the optional weekly check-in. Privacy can hide names in reminders. Settings also shows your Plus plan, manages subscriptions, restores purchases, records your last backup date, and includes troubleshooting and the app version.</p>
+            <p>Pick your appearance, language, and default logging channel. Set a favorite snooze time and choose when your optional weekly check-in arrives.</p>
           </div>
           <div class="card-visual" aria-hidden="true">
             <div class="v-settings">
@@ -644,11 +643,9 @@
                 <span>Appearance</span>
                 <span class="v-seg v-seg-small"><i>System</i><i>Light</i><i class="on">Dark</i></span>
               </div>
-              <div class="v-setting"><span>Language</span><span class="v-chev">›</span></div>
               <div class="v-setting"><span>Default channel</span><b>Last used</b></div>
-              <div class="v-setting"><span>Weekly check-in</span><b>Sunday · 6:00 PM</b></div>
-              <div class="v-setting"><span>Hide names in reminders</span><b>On</b></div>
-              <div class="v-setting"><span>Troubleshooting</span><span class="v-chev">›</span></div>
+              <div class="v-setting"><span>Remind Me Later</span><b>1 hour</b></div>
+              <div class="v-setting"><span>Weekly check-in</span><b>Sun · 6:00 PM</b></div>
             </div>
           </div>
         </article>
@@ -668,9 +665,9 @@
         <div>
           <div class="p-mock" aria-hidden="true">
             <span class="mock-ico"><svg class="ico" focusable="false"><use href="#ico-iphone"></use></svg></span>
-            <span class="mock-copy"><b>Stored on this iPhone</b><span>No upload, no sync</span></span>
+            <span class="mock-copy"><b>Stored on this device</b><span>No upload, no sync</span></span>
           </div>
-          <h3>Stays on your iPhone</h3>
+          <h3>Stays on your device</h3>
           <p>Categories, people, photos, interactions, reminders, notes, dates, and insights live in the app’s local database on your device.</p>
         </div>
         <div>
@@ -757,7 +754,7 @@
         </details>
         <details class="faq-item">
           <summary>Where is my data stored?</summary>
-          <p>On your iPhone, in the app’s local database: people, photos, interactions, reminders, notes, dates, and insights. There’s no account and no relationship-data cloud. Apple handles purchases through the App Store.</p>
+          <p>Your people, photos, interactions, reminders, notes, dates, and insights are stored on the iPhone or iPad where you use BondLog. There’s no account and no relationship-data cloud. Apple handles purchases through the App Store.</p>
         </details>
         <details class="faq-item">
           <summary>Do I need an account or an internet connection?</summary>
@@ -769,8 +766,12 @@
           <p>An optional Plus upgrade adds unlimited people, categories, and history; 90-day, one-year, and all-time Contact rhythm with a typical-gap chart; period comparisons and channel changes; Plus Insights; smart reminders; minute/hour Keep in Touch reminders; and a Weekly review in Reach out. Plus is available as a monthly or annual subscription or a one-time Lifetime purchase. You can manage subscriptions and restore purchases in Settings. Basic Insights, logging, widgets and backup recovery stay free. Restoring a backup or unarchiving people remains available even above the free active-person allowance.</p>
         </details>
         <details class="faq-item">
+          <summary>Can I fix an interaction or add one from earlier?</summary>
+          <p>Tap <strong>Undo</strong> after logging, or open the person’s <strong>Summary → Recent History</strong> to edit or delete an older entry. Open <strong>Log Interaction</strong> on their profile to pick a past date or save the interaction and set a one-time reminder with <strong>Log with Reminder</strong>.</p>
+        </details>
+        <details class="faq-item">
           <summary>How do reminders work?</summary>
-          <p>Each person can have a one-time reminder — set with hour and minute wheels or a custom date and time, with an optional note — and a separate keep-in-touch schedule that repeats weekly to custom. When something is due, Remind Me Later offers quick choices from 15 minutes to next week (or a custom date). Reminders are local notifications with Log, Snooze, and Complete actions, plus an optional weekly check-in on the day and time you choose. Reminder settings shows notification status and can send a test notification, and Hide names in reminders keeps names, notes, and occasion labels out of alerts.</p>
+          <p>Each person can have a one-time reminder and a separate Keep in Touch schedule. Snooze a due reminder from 15 minutes to next week or pick a date. In <strong>Settings → Reminders</strong>, set a default one-time delay, favorite snooze, or weekly check-in. Check notification permission or send a test if an alert doesn’t arrive. <strong>Hide names in reminders</strong> keeps personal details out of alerts.</p>
         </details>
         <details class="faq-item">
           <summary>What do the insights show?</summary>
@@ -778,11 +779,11 @@
         </details>
         <details class="faq-item">
           <summary>What are Special Dates, memory cues, and notes?</summary>
-          <p>A birthday, labeled special dates, and a short memory cue you want to remember before reaching out. Birthdays and special dates appear in Reach out when they’re near, and the memory cue appears in their profile and in Reach out. Each profile also keeps a list of dated notes — add, edit, or delete them there, and saved notes appear on the person’s People card.</p>
+          <p>Birthdays and special dates appear in Reach out when they’re close. You can turn on a yearly reminder for each date. A memory cue appears in the profile and in Reach out. Dated notes can be added, edited, or deleted from the profile, and saved notes also appear on the People card.</p>
         </details>
         <details class="faq-item">
           <summary>Can I log without opening the app?</summary>
-          <p>Yes. The free medium and large Home Screen widgets let you tap a person, choose Them or You, then the channel, and the interaction is saved with Undo. It pages through up to twelve people, ordered by your list or by most overdue. The small widget shows a read-only grid.</p>
+          <p>Yes. On any Home Screen size, tap a person, choose Them or You, then choose the channel. The free widgets support Undo and page through up to twelve people in List order or Most overdue order. Lock Screen widgets show a person or their recency and open BondLog when tapped.</p>
         </details>
         <details class="faq-item">
           <summary>Can I back up and restore my journal?</summary>
@@ -794,7 +795,7 @@
         </details>
         <details class="faq-item">
           <summary>What do I need to run it?</summary>
-          <p>An iPhone with iOS 27 or later. The app is localized in 30 languages, follows your system appearance with a System / Light / Dark picker, and includes a Language row in Settings. It supports Dynamic Type, VoiceOver, and Reduce Motion. The Support footer in Settings shows the version and build.</p>
+          <p>An iPhone running iOS 27 or later, or an iPad running iPadOS 27 or later. BondLog is available in 30 languages and supports Dynamic Type, VoiceOver, and Reduce Motion. Settings lets you choose System, Light, or Dark appearance and change the app language.</p>
         </details>
       </div>
     </div>
@@ -804,7 +805,7 @@
   <section class="section section-tint download" id="download">
     <div class="wrap reveal">
       <h2 class="headline">Be there for the people who&nbsp;matter.</h2>
-      <p class="lede">Start your private relationship journal on iPhone. Free to download, with optional BondLog Plus.</p>
+      <p class="lede">Start your private relationship journal on iPhone or iPad. Free to download, with optional BondLog Plus.</p>
       <p class="download-actions"><a class="btn btn-big" href="https://apps.apple.com/us/app/bondlog/id6839401914">Download on the App Store</a></p>
     </div>
   </section>
