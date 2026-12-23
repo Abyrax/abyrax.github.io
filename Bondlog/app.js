@@ -495,9 +495,9 @@
   }
 
   var INSIGHTS = [
-    { title: 'A run of you reaching out', body: 'Your last 3 interactions with Maya were all started by you.', foot: 'Maya · calculated on this iPhone' },
-    { title: 'Your longest gap in a while', body: 'You and Sofia went 6 weeks without a logged interaction.', foot: 'Sofia · calculated on this iPhone' },
-    { title: 'A quiet channel', body: 'Calls with Priya slowed while messages held steady.', foot: 'Priya · calculated on this iPhone' }
+    { title: 'A run of you reaching out', body: 'Your last 3 interactions with Maya were all started by you.', foot: 'Maya · calculated on this device' },
+    { title: 'You’ve been in touch less often', body: 'Logged interactions with Sofia in the last 30 days: 1. In the previous 30 days: 4.', foot: 'Sofia · calculated on this device' },
+    { title: 'A channel went quiet', body: 'You last connected with Priya 6 weeks ago (call). This used to be a regular way to stay in touch.', foot: 'Priya · calculated on this device' }
   ];
   var insightCard = document.getElementById('insightCard');
   if (insightCard) {

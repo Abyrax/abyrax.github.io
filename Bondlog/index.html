@@ -47,7 +47,7 @@
     "Reach out list with due reminders and upcoming dates",
     "One-time and keep-in-touch local reminders with quick snooze presets",
     "Reminder notification status, test notifications, and name-hiding privacy",
-    "Birthdays and special dates with optional yearly alerts, memory cues, and dated notes",
+    "Birthdays and special dates with optional yearly alerts and dated notes",
     "Basic and Plus on-device insights with a per-person photo filter",
     "General stats with interaction, people, initiation, and channel breakdowns",
     "Per-person contact rhythm, recent history, and Plus gap chart",
@@ -65,7 +65,7 @@
 <link rel="icon" href="assets/BondLogIcon-32.png" sizes="32x32">
 <link rel="icon" href="assets/BondLogIcon-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="assets/BondLogIcon-192.png">
-<link rel="stylesheet" href="styles.css?v=34">
+<link rel="stylesheet" href="styles.css?v=36">
 </head>
 <body>
 <svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
@@ -135,6 +135,18 @@
     <path d="M6.5 6.5 7.4 19a2 2 0 0 0 2 1.9h5.2a2 2 0 0 0 2-1.9l.9-12.5"/>
     <path d="M10.3 10.2v7M13.7 10.2v7"/>
   </symbol>
+  <symbol id="ico-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3.5" y="3.5" width="7" height="7" rx="1.4"/>
+    <rect x="13.5" y="3.5" width="7" height="7" rx="1.4"/>
+    <rect x="3.5" y="13.5" width="7" height="7" rx="1.4"/>
+    <rect x="13.5" y="13.5" width="7" height="7" rx="1.4"/>
+  </symbol>
+  <symbol id="ico-list" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <circle cx="4.5" cy="6" r="1" fill="currentColor" stroke="none"/>
+    <circle cx="4.5" cy="12" r="1" fill="currentColor" stroke="none"/>
+    <circle cx="4.5" cy="18" r="1" fill="currentColor" stroke="none"/>
+    <path d="M8.5 6h12M8.5 12h12M8.5 18h12"/>
+  </symbol>
 </svg>
 
 <a class="skip-link" href="#main">Skip to content</a>
@@ -177,7 +189,7 @@
   <section class="hero" id="top">
     <div class="hero-grid">
       <div class="hero-copy">
-        <p class="hero-chip"><span class="mark mark-dark"><img class="mark-icon" src="assets/BondLogIcon-192.png" alt="" width="192" height="192" decoding="async"><img class="mark-rope" src="assets/bondlog-mark-192.png" alt="" width="192" height="192" decoding="async"></span>BondLog <em>· private relationship journal</em></p>
+        <div class="hero-logo mark mark-dark" aria-hidden="true"><img class="mark-icon" src="assets/BondLogIcon-192.png" alt="" width="192" height="192" decoding="async"><img class="mark-rope" src="assets/bondlog-mark-192.png" alt="" width="192" height="192" decoding="async"></div>
         <h1 class="hero-headline"><span>Your people.</span> <span>Still close<i class="hero-dot" aria-hidden="true">.</i></span></h1>
         <p class="lede">BondLog is a quiet journal for the relationships you want to keep warm. Log a call, a message, or a meet-up in a swipe, see who’s due for a catch-up, and set reminders that fit your rhythm. <strong>Your journal stays on your device.</strong></p>
         <div class="hero-actions">
@@ -205,7 +217,7 @@
             <div class="people-view" data-view="people">
             <div class="people-head">
               <p class="app-title">People</p>
-              <span class="layout-picker" aria-hidden="true"><span>Gallery</span><span class="on">List</span></span>
+              <span class="layout-picker" aria-hidden="true"><span><svg class="ico" focusable="false"><use href="#ico-grid"></use></svg></span><span class="on"><svg class="ico" focusable="false"><use href="#ico-list"></use></svg></span></span>
             </div>
             <div class="chips" role="group" aria-label="Filter demo people">
               <button type="button" class="chip selected" aria-pressed="true" data-filter="All">All</button>
@@ -257,7 +269,7 @@
               </li>
               <li class="person person-add" data-category="All">
                 <span class="avatar">＋</span>
-                <span class="p-copy"><b class="pname">Add Person</b><small class="plast">Your circle, your pace</small></span>
+                <span class="p-copy"><b class="pname">Add Person</b></span>
               </li>
             </ul>
             </div>
@@ -275,7 +287,7 @@
                   <span>Your last 3 interactions with Maya were all started by you.</span>
                   <small>Maya</small>
                 </div>
-                <p class="phone-insight-note">Calculated on this iPhone from your logged interactions.</p>
+                <p class="phone-insight-note">Calculated on this device from your logged interactions.</p>
               </div>
               <div class="phone-stats" data-insight-panel="stats" hidden>
                 <div class="phone-stats-range" role="group" aria-label="Stats range">
@@ -289,7 +301,7 @@
                 <div class="phone-stats-card">
                   <b>Who reached out</b>
                   <span class="phone-split"><i class="you" data-bar-30="61" data-bar-all="58" style="width:61%"></i><i class="them"></i></span>
-                  <span class="phone-legend">You <b data-count-30="11" data-count-all="37">11</b> · Them <b data-count-30="7" data-count-all="27">7</b></span>
+                  <span class="phone-legend">You reached out <b data-count-30="11" data-count-all="37">11</b> · They reached out <b data-count-30="7" data-count-all="27">7</b></span>
                 </div>
                 <div class="phone-stats-card">
                   <b>Communication</b>
@@ -303,17 +315,22 @@
 
             <div class="reachout-view" data-view="reachout" hidden>
               <p class="app-title">Reach out</p>
+              <div class="ro-weekly">
+                <svg class="ico" focusable="false"><use href="#ico-calendar"></use></svg>
+                <b>Weekly review</b>
+                <span class="ro-chev" aria-hidden="true">›</span>
+              </div>
               <p class="ro-section ro-section-first">Due now</p>
               <div class="ro-card">
                 <div class="ro-head">
                   <span class="ro-avatar" style="--av-bg:linear-gradient(140deg,rgba(185,245,0,.3),rgba(185,245,0,.55))">👩🏼</span>
-                  <span class="ro-info"><b>Priya</b><small>Keep in touch · 11 days</small></span>
+                  <span class="ro-info"><b>Priya</b><small>Reminder due · Jun 12</small></span>
+                  <span class="ro-chev" aria-hidden="true">›</span>
                 </div>
-                <div class="ro-actions"><span class="ro-btn primary">Log</span><span class="ro-btn">Remind Me Later</span><span class="ro-open">Open Person</span></div>
-                <div class="ro-chips"><span>15 min</span><span>1 hour</span><span>Tomorrow</span><span>Next week</span></div>
+                <div class="ro-actions"><span class="ro-btn primary">Log</span><span class="ro-later"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 1.8"/></svg>Later</span></div>
               </div>
               <p class="ro-section">Upcoming</p>
-              <div class="ro-up"><span class="ro-up-name">Jonas</span><small>Reminder · tomorrow</small></div>
+              <div class="ro-up"><span class="ro-up-name">Jonas</span><small>Reminder · Jun 13</small></div>
               <div class="ro-up"><span class="ro-up-name">Maya</span><small>Birthday · in 5 days</small></div>
             </div>
 
@@ -405,7 +422,7 @@
       <div class="people-grid">
         <div class="people-copy">
           <h2 class="headline">Your people, a little closer.</h2>
-          <p class="lede">Keep people in a List, arrange them in your own order, and tap a row to log in a swipe. <strong>Every interaction starts with you.</strong></p>
+          <p class="lede">Keep people in a List or Gallery, arrange them in your own order, and tap a card or row to log in a swipe. <strong>Every interaction starts with you.</strong></p>
           <ul class="people-points" role="list">
             <li><b>One swipe to log</b><span>Right when you reached out, left when they did.</span></li>
             <li><b>A profile one tap away</b><span>Reminders, dates, notes and summary behind the chevron.</span></li>
@@ -417,7 +434,7 @@
             <source srcset="assets/app/people-light-720.avif?v=3" type="image/avif">
             <img src="assets/app/people-light-720.jpg?v=3" alt="BondLog People in List view in Light appearance: Maya selected with her attached swipe panel, Priya below her, emoji avatars, and a profile chevron on each person row." width="720" height="1565" loading="lazy" decoding="async">
           </picture>
-          <figcaption><b>One tap, then a swipe.</b><span>Tap a row to open its swipe controls; the chevron opens the full profile.</span></figcaption>
+          <figcaption><b>One tap, then a swipe.</b><span>Tap a card or row for its swipe controls; the chevron opens the full profile.</span></figcaption>
         </figure>
       </div>
       <p class="fine people-fine">Actual iOS app capture, using fictional people. Choose System, Light or Dark in Settings. BondLog never reads your messages or contacts.<sup><a href="#fn1" id="fnref1">1</a></sup></p>
@@ -484,13 +501,18 @@
           </div>
           <div class="card-visual" aria-hidden="true">
             <div class="v-reachout">
+              <div class="ro-weekly">
+                <svg class="ico" focusable="false"><use href="#ico-calendar"></use></svg>
+                <b>Weekly review</b>
+                <span class="ro-chev" aria-hidden="true">›</span>
+              </div>
               <div class="ro-card">
                 <div class="ro-head">
                   <span class="ro-avatar" style="--av-bg:linear-gradient(140deg,rgba(185,245,0,.3),rgba(185,245,0,.55))">👩🏼</span>
-                  <span class="ro-info"><b>Priya</b><small>Keep in touch · 11 days</small></span>
+                  <span class="ro-info"><b>Priya</b><small>Reminder due · Jun 12</small></span>
+                  <span class="ro-chev" aria-hidden="true">›</span>
                 </div>
-                <div class="ro-actions"><span class="ro-btn primary">Log</span><span class="ro-btn">Remind Me Later</span></div>
-                <div class="ro-chips"><span>15 min</span><span>1 hour</span><span>Tomorrow</span><span>Next week</span></div>
+                <div class="ro-actions"><span class="ro-btn primary">Log</span><span class="ro-later"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 1.8"/></svg>Later</span></div>
               </div>
             </div>
           </div>
@@ -517,8 +539,8 @@
 
         <article class="card reveal">
           <div class="card-copy">
-            <h3>Dates, notes, and memory cues</h3>
-            <p>Save birthdays and special dates with optional yearly alerts. Keep a short memory cue and dated notes in each profile so you can remember what to ask about next time.</p>
+            <h3>Dates and notes</h3>
+            <p>Save birthdays and special dates with optional yearly alerts. Keep dated notes in each profile so you can remember what to ask about next time.</p>
           </div>
           <div class="card-visual" aria-hidden="true">
             <div class="v-dates">
@@ -532,7 +554,7 @@
         <article class="card reveal">
           <div class="card-copy">
             <h3>See where you stand</h3>
-            <p>Open a person’s Summary to see their Contact rhythm, who reached out, and which channels you used. Filter Recent History by period or channel. Plus adds longer ranges, a typical-gap chart, and period comparisons.</p>
+            <p>Open a person’s Summary to see their Contact rhythm through Activity, Calendar, and When lenses. Filter Recent History by period or channel. Plus adds the Gaps lens, longer ranges, a typical-gap chart, and period comparisons.</p>
           </div>
           <div class="card-visual" aria-hidden="true">
             <div class="v-activity">
@@ -540,13 +562,14 @@
                 <span>Contact rhythm</span>
                 <span class="v-trend">30 days</span>
               </div>
+              <div class="v-lenses" aria-hidden="true"><i>Activity</i><i class="on">Calendar</i><i>When</i></div>
               <div class="v-rhythm-grid" aria-hidden="true">
                 <i></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i>
                 <i></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i>
                 <i></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i>
               </div>
               <div class="v-chart-axis"><small>Nov 1</small><small>Nov 30</small></div>
-              <small class="v-rhythm-note">Each mark is a day with logged contact.</small>
+              <small class="v-rhythm-note">Days with logged contact.</small>
               <div class="v-summary">
                 <div class="v-row"><span>You called Maya</span><b>Today</b></div>
                 <div class="v-row"><span>Next reminder</span><b>Thu · 8:00 PM</b></div>
@@ -564,12 +587,12 @@
             <div class="v-insight" id="insightCard">
               <b class="insight-title">A run of you reaching out</b>
               <span class="insight-body">Your last 3 interactions with Maya were all started by you.</span>
-              <small class="insight-foot">Maya · calculated on this iPhone</small>
+              <small class="insight-foot">Maya · calculated on this device</small>
               <span class="insight-dots" aria-hidden="true"><i class="on"></i><i></i><i></i></span>
             </div>
             <div class="v-feed-rows">
-              <span><b>2</b> Longest gap <small>Sofia</small></span>
-              <span><b>3</b> Quiet channel <small>Priya</small></span>
+              <span><b>2</b> Longest gap so far <small>Sofia</small></span>
+              <span><b>3</b> A channel went quiet <small>Priya</small></span>
             </div>
           </div>
         </article>
@@ -593,8 +616,8 @@
                 <p class="v-stats-label">Who reached out</p>
                 <div class="v-split"><i class="you"></i><i class="them"></i></div>
                 <div class="v-legend">
-                  <span><i class="you"></i>You <b>11</b> <small>61%</small></span>
-                  <span><i class="them"></i>Them <b>7</b> <small>39%</small></span>
+                  <span><i class="you"></i>You reached out <b>11</b> <small>61%</small></span>
+                  <span><i class="them"></i>They reached out <b>7</b> <small>39%</small></span>
                 </div>
               </div>
               <div class="v-stats-block">
@@ -617,7 +640,7 @@
           </div>
           <div class="card-visual" aria-hidden="true">
             <div class="v-org">
-              <span class="layout-picker"><span>Gallery</span><span class="on">List</span></span>
+              <span class="layout-picker" aria-hidden="true"><span><svg class="ico" focusable="false"><use href="#ico-grid"></use></svg></span><span class="on"><svg class="ico" focusable="false"><use href="#ico-list"></use></svg></span></span>
               <div class="chips">
                 <span class="chip selected">All</span><span class="chip">Family</span><span class="chip">Friends</span>
               </div>
@@ -762,8 +785,8 @@
         </details>
         <details class="faq-item">
           <summary>Is it free?</summary>
-          <p>The journal is free to use, with no ads: up to five active people, two categories, unlimited logging, 30-day history in the list, and day/week plus one-time reminders.</p>
-          <p>An optional Plus upgrade adds unlimited people, categories, and history; 90-day, one-year, and all-time Contact rhythm with a typical-gap chart; period comparisons and channel changes; Plus Insights; smart reminders; minute/hour Keep in Touch reminders; and a Weekly review in Reach out. Plus is available as a monthly or annual subscription or a one-time Lifetime purchase. You can manage subscriptions and restore purchases in Settings. Basic Insights, logging, widgets and backup recovery stay free. Restoring a backup or unarchiving people remains available even above the free active-person allowance.</p>
+          <p>The journal is free to use, with no ads: up to five active people, two categories total (the starter Family and Friends categories count toward the limit and can be renamed), full interaction logging, 30-day history in the list, and weekly, every-two-weeks, monthly, or custom-day Keep in Touch reminders plus one-time reminders.</p>
+          <p>An optional Plus upgrade adds unlimited people, categories, and history; 90-day and one-year ranges, the Gaps lens, a typical-gap chart, period comparisons, and channel trends; Plus Insights; smart reminders; minute/hour Keep in Touch reminders; and a Weekly review in Reach out. Plus is available as a monthly or annual subscription or a one-time Lifetime purchase. You can manage subscriptions and restore purchases in Settings. Basic Insights, logging, widgets and backup recovery stay free. Restoring a backup or unarchiving people remains available even above the free active-person allowance.</p>
         </details>
         <details class="faq-item">
           <summary>Can I fix an interaction or add one from earlier?</summary>
@@ -775,11 +798,11 @@
         </details>
         <details class="faq-item">
           <summary>What do the insights show?</summary>
-          <p>Insights has two views. The feed ranks on-device observations — streaks, longest gaps, favorite dayparts, quiet channels, and category trends. A photo row filters the feed by person. General stats shows 7 days, 30 days, or all time, with interactions, people contacted, who reached out, and a communication breakdown by channel. Basic Insights is free; Plus adds typical-gap and two-period channel comparisons that open the matching Summary, with one matching preview free. New cards can be hidden with Undo and shown again, and you choose which people and types appear. Each person also keeps their own insights and summary. Calculated on device, and never about anyone’s feelings.</p>
+          <p>Insights has two views. The feed ranks on-device observations — streaks, longest gaps, favorite dayparts, quiet channels, and category trends. A photo row filters the feed by person. General stats shows 7 days, 30 days, or all time, with interactions, people contacted, who reached out, and a communication breakdown by channel. Basic Insights is free; Plus adds typical-gap and two-period channel comparisons that open the matching Summary, with one matching preview free. New cards can be hidden with Undo and shown again, and you choose which people and types appear. Each person also keeps their own insights and summary. If there isn’t enough data yet, BondLog says so instead of guessing. Calculated on device, and never about anyone’s feelings.</p>
         </details>
         <details class="faq-item">
-          <summary>What are Special Dates, memory cues, and notes?</summary>
-          <p>Birthdays and special dates appear in Reach out when they’re close. You can turn on a yearly reminder for each date. A memory cue appears in the profile and in Reach out. Dated notes can be added, edited, or deleted from the profile, and saved notes also appear on the People card.</p>
+          <summary>What are Special Dates and notes?</summary>
+          <p>Birthdays and special dates appear in Reach out when they’re close. You can turn on a yearly reminder for each date. Dated notes can be added, edited, or deleted from the profile; your latest note also appears on the profile and in Reach out, and saved notes appear on the People card.</p>
         </details>
         <details class="faq-item">
           <summary>Can I log without opening the app?</summary>
@@ -795,7 +818,7 @@
         </details>
         <details class="faq-item">
           <summary>What do I need to run it?</summary>
-          <p>An iPhone running iOS 18, 26, or 27, or an iPad running iPadOS 18, 26, or 27. BondLog is available in 30 languages and supports Dynamic Type, VoiceOver, and Reduce Motion. Settings lets you choose System, Light, or Dark appearance and change the app language.</p>
+          <p>An iPhone running iOS 18, 26, or 27, or an iPad running iPadOS 18, 26, or 27. BondLog is available in 30 languages and supports Dynamic Type, VoiceOver, and Reduce Motion. Settings lets you choose System, Light, or Dark appearance, and the Language row opens system language settings.</p>
         </details>
       </div>
     </div>
@@ -825,6 +848,6 @@
   </div>
 </footer>
 
-<script src="app.js?v=22"></script>
+<script src="app.js?v=23"></script>
 </body>
 </html>
