@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Production paths under https://abyrax.com/Bondlog/ -->
+<!-- Production paths -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://abyrax.com/Bondlog/</loc><priority>1.0</priority></url>
+  <url><loc>https://abyrax.com/bondlog/download</loc><priority>0.8</priority></url>
+  <url><loc>https://abyrax.com/bondlog/download-en</loc><priority>0.6</priority></url>
+  <url><loc>https://abyrax.com/bondlog/download-pl</loc><priority>0.6</priority></url>
+  <url><loc>https://abyrax.com/bondlog/download-de</loc><priority>0.6</priority></url>
   <url><loc>https://abyrax.com/Bondlog/privacy.html</loc><priority>0.3</priority></url>
   <url><loc>https://abyrax.com/Bondlog/terms.html</loc><priority>0.3</priority></url>
   <url><loc>https://abyrax.com/Bondlog/support.html</loc><priority>0.4</priority></url>

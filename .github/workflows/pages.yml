@@ -29,6 +29,15 @@ jobs:
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
+      - name: Expose lowercase BondLog download route
+        run: |
+          mkdir -p bondlog/assets
+          cp Bondlog/download.html bondlog/download.html
+          cp Bondlog/download-en.html bondlog/download-en.html
+          cp Bondlog/download-pl.html bondlog/download-pl.html
+          cp Bondlog/download-de.html bondlog/download-de.html
+          cp -R Bondlog/assets/download bondlog/assets/download
+
       - name: Upload website
         uses: actions/upload-pages-artifact@v4
         with:
